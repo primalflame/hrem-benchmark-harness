@@ -1,0 +1,19 @@
+[package]
+name = "hrem-benchmark-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rand = "0.8"
+
+[[bin]]
+name = "hrem_semantic_proof"
+path = "src/bin/hrem_semantic_proof.rs"
+
+[[bin]]
+name = "hrem_dropout_proof"
+path = "src/bin/hrem_dropout_proof.rs"
+
+[[bin]]
+name = "hrem_adaptive_settlement"
+path = "src/bin/hrem_adaptive_settlement.rs"
